@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Isabela Alves Beauty | Maquiagem e Cabelo em Botucatu</title>
+<meta name="description" content="Cabelo colorido, mechas, corte e maquiagem em Botucatu. Marque seu horário pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#15121a;--wall:#fbf9f6;--mag:#e6277f;--blue:#2b5bd7;--or:#f58a1f;--vio:#8a4fd8;--tur:#19b8b0;--pad:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 Manrope,sans-serif;background:var(--wall);color:var(--ink);padding-bottom:84px}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:Syne,sans-serif;line-height:1.02;letter-spacing:-.02em}
+.wrap{padding:0 var(--pad);max-width:1180px;margin:0 auto}
+section{padding:64px 0}
+.btn{display:inline-block;background:var(--mag);color:#fff;font-weight:700;text-decoration:none;padding:15px 24px;border-radius:6px}
+.btn.alt{background:transparent;border:2px solid currentColor}
+/* topo */
+.top{background:var(--ink);color:#fff;padding:22px 0 56px}
+.top .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.brand{font:700 15px Syne;letter-spacing:.14em;text-transform:uppercase;margin-bottom:28px;display:flex;justify-content:space-between;gap:12px}
+.brand span{color:#ffffff99}
+.top h1{font-size:clamp(40px,11vw,92px);font-weight:800}
+.top h1 em{font-style:normal;color:var(--mag)}
+.top p{color:#ffffffcc;margin:18px 0 26px;max-width:46ch}
+.hero-img{border-radius:0;overflow:hidden;aspect-ratio:4/4.4}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+.discs{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.disc{width:calc(33.33% - 8px);max-width:150px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;text-align:center;text-decoration:none;font:700 13px/1.1 Syne;color:#fff;padding:8px;transition:transform .25s}
+.disc:hover{transform:scale(1.07) rotate(-4deg)}
+.d1{background:var(--mag)}.d2{background:var(--blue)}.d3{background:var(--vio)}.d4{background:var(--or);color:var(--ink)}.d5{background:var(--tur);color:var(--ink)}
+/* servicos */
+.sv h2,.gal h2,.sal h2,.how h2{font-size:clamp(34px,8vw,64px);margin-bottom:12px}
+.lead{color:#555;max-width:52ch;margin-bottom:34px}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
+.card{position:relative;background:#fff;border:2px solid var(--ink);overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.card .ph{aspect-ratio:4/4.6;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.card .tx{padding:18px 18px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:26px}
+.card .dot{position:absolute;top:14px;left:14px;width:46px;height:46px;border-radius:50%;border:3px solid #fff}
+.card .btn{align-self:flex-start;margin-top:auto}
+/* galeria escura */
+.gal{background:var(--ink);color:#fff}
+.strip{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
+.strip img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.rate{display:inline-block;margin-top:14px;font-weight:700;color:var(--or)}
+/* salao */
+.sal .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:26px;align-items:center}
+.sal .pic{aspect-ratio:3/3.6;overflow:hidden}
+.sal .pic img{width:100%;height:100%;object-fit:cover}
+/* como */
+.how{background:var(--mag);color:#fff}
+.how ol{list-style:none;padding:0;display:grid;gap:14px;margin:26px 0 32px;counter-reset:n}
+.how li{counter-increment:n;display:flex;gap:16px;align-items:center;font-weight:700;font-size:19px}
+.how li::before{content:counter(n);flex:none;width:46px;height:46px;border-radius:50%;background:#fff;color:var(--mag);display:grid;place-items:center;font:800 20px Syne}
+.how .btn{background:#fff;color:var(--mag)}
+footer{padding:44px 0;background:var(--ink);color:#ffffffcc;font-size:15px}
+footer b{color:#fff;display:block;font:700 22px Syne;margin-bottom:6px}
+.fix{position:fixed;left:var(--pad);right:var(--pad);bottom:14px;text-align:center;box-shadow:0 8px 24px #0006;transform:translateY(170%);transition:transform .3s;z-index:9}
+.fix.on{transform:none}
+@media(min-width:760px){
+ :root{--pad:40px}
+ .top .grid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:end;gap:48px}
+ .hero-img{aspect-ratio:4/5}
+ .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .strip{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .sal .grid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px}
+ .disc{width:92px;font-size:11px}
+ .top h1{font-size:clamp(40px,5.2vw,76px)}
+ .discs{flex-wrap:nowrap;gap:10px}
+ .fix{left:auto;right:28px;width:auto;padding:15px 28px}
+ body{padding-bottom:0}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style><link rel="stylesheet" href="kit.css"><style>.kx,.kx *{box-sizing:border-box}.kx{position:relative;font-family:Manrope, sans-serif;font-size:17px;line-height:1.55;text-align:left;width:100vw;margin:0 0 0 calc(50% - 50vw);max-width:none;grid-column:1/-1}html,body{overflow-x:clip}
+.kx-b{padding:clamp(68px,9vw,128px) clamp(20px,11.81vw,170px);margin:0}@media(min-width:1500px){.kx-b{padding-left:calc(50vw - 550px);padding-right:calc(50vw - 550px)}}
+.kx h2{font-family:Syne, sans-serif;font-weight:700;font-style:normal;text-transform:none;font-size:clamp(34px,4.44vw,64px);line-height:1.1;margin:0 0 clamp(28px,4vw,52px);padding:0;color:inherit;text-align:left;text-wrap:balance;max-width:none;background:none;border:0}
+.kx p{margin:0;max-width:36em;color:inherit;font-size:inherit;opacity:1;text-align:left}.kx-e{background:rgb(21,18,26);color:rgb(251,249,246)}.kx-m{background:rgb(230,39,127);color:rgb(24,20,20)}.kx-q{background:rgb(251,249,246);color:rgb(21,18,26)}
+.kx-d{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(36px,4vw,60px) 32px}.kx figure{margin:0;background:none;color:inherit;border-radius:0;box-shadow:none;transform:none;overflow:visible;height:auto;padding:18px 0 0;border:0;border-top:1px solid currentColor;grid-column:span 2}.kx figure:first-child{grid-column:1/-1}.kx-3 figure{grid-column:span 3}.kx-2 figure{grid-column:1/-1}
+.kx blockquote{margin:0;padding:0;border:0;font-family:inherit;font-size:1.12em;line-height:1.45;color:inherit;font-style:normal;background:none}.kx figure:first-child blockquote{font-size:clamp(25px,3.1vw,44px);line-height:1.22;max-width:24em;text-wrap:balance}.kx figcaption{margin-top:14px;font-size:15px;font-weight:600;color:inherit}
+.kx-m{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,6vw,96px);align-items:start}.kx form{background:#fff;color:rgb(24,20,20);padding:clamp(20px,3vw,40px);display:grid;gap:12px;margin:0;width:100%;max-width:none;border:0;border-radius:0;box-shadow:none}
+.kx fieldset{border:0;padding:0;margin:0;min-width:0}.kx legend,.kx .kx-l{font-weight:600;padding:0;font-size:16px;margin:0;display:block;min-height:0;color:inherit}.kx-o{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0 6px}
+.kx .kx-o label{display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;margin:0;border:1px solid rgb(24,20,20);line-height:1.2;font-size:16px;color:rgb(24,20,20);background:#fff;font-weight:400}.kx .kx-o label:has(:checked){background:rgb(230,39,127);color:rgb(24,20,20);border-color:rgb(230,39,127)}.kx-o label:has(:focus-visible){outline:3px solid;outline-offset:2px}
+.kx input[type=text]{font-family:inherit;border:1px solid rgb(24,20,20);border-radius:0;padding:8px 12px;background:#fff;color:rgb(24,20,20);margin:0}.kx input::placeholder{color:rgb(105,98,98)}.kx [data-msg]{border-left:3px solid rgb(230,39,127);padding-left:14px;min-height:4.7em}
+.kx a.kx-a{display:flex;align-items:center;justify-content:center;min-height:54px;padding:12px 20px;background:rgb(230,39,127);color:rgb(24,20,20);font-weight:600;text-decoration:none;border:0;border-radius:6px;width:100%;text-align:center}
+.kx-q{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(48px,7vw,110px);align-items:start}.kx details{border:0;border-bottom:1px solid currentColor;padding:0;margin:0;background:none}.kx summary{font-weight:600;font-size:1.1em;padding:14px 0;line-height:1.3;color:inherit}.kx details p{padding:0 36px 20px 0}
+.kx table{width:100%;border-collapse:collapse;font-size:inherit;color:inherit}.kx th,.kx td{text-align:left;font-weight:400;padding:12px 0;border:0;border-bottom:1px solid currentColor;background:none;color:inherit}.kx td{text-align:right}.kx .kx-f{opacity:.72}
+@media(max-width:800px){.kx-m,.kx-q,.kx-d{grid-template-columns:minmax(0,1fr)}.kx figure,.kx figure:first-child{grid-column:1/-1}}</style></head><body>
+<header class="top"><div class="wrap">
+ <div class="brand">Isabela Alves Beauty <span>Botucatu</span></div>
+ <div class="grid">
+  <div><h1>Cor no cabelo.<br><em>Arte</em> no rosto.</h1>
+  <p>Cabelo e maquiagem em Botucatu, com nota 5 em 118 avaliações no Google. Escolha um serviço e marque seu horário pelo WhatsApp.</p>
+  <a class="btn" id="cta" href="#">Marcar horário</a>
+  <div class="discs" aria-label="Serviços">
+   <a class="disc d1" href="#s1">Cabelo<br>colorido</a><a class="disc d2" href="#s2">Mechas<br>azuis</a><a class="disc d3" href="#s3">Cabelo<br>longo</a><a class="disc d4" href="#s4">Corte<br>e cor</a><a class="disc d5" href="#s5">Maquiagem<br>artística</a>
+  </div></div>
+  <div class="hero-img"><img src="img/f0.jpg" width="1079" height="1328" alt="Cabelo com cores fantasia em rosa, azul e laranja"></div>
+ </div></div></header>
+
+<section class="sv"><div class="wrap">
+ <h2>Escolha o seu disco.</h2>
+ <p class="lead">Cada serviço abre a conversa com a mensagem pronta. É só enviar.</p>
+ <div class="cards">
+  <article class="card" id="s1"><span class="dot" style="background:var(--mag)"></span><div class="ph"><img src="img/f0.jpg" width="1079" height="1328" loading="lazy" alt="Cabelo colorido fantasia"></div><div class="tx"><h3>Cabelo colorido</h3><p>Cores fantasia em rosa, azul, laranja e violeta.</p><a class="btn" data-m="Oi! Quero marcar um horário para cabelo colorido (cor fantasia).">Marcar horário</a></div></article>
+  <article class="card" id="s2"><span class="dot" style="background:var(--blue)"></span><div class="ph"><img src="img/f1.jpg" width="1400" height="1867" loading="lazy" alt="Cabelo escuro com mechas azuis"></div><div class="tx"><h3>Mechas coloridas</h3><p>Uma mecha de cor por baixo, discreta ou chamativa.</p><a class="btn" data-m="Oi! Quero marcar um horário para mechas coloridas.">Marcar horário</a></div></article>
+  <article class="card" id="s3"><span class="dot" style="background:var(--vio)"></span><div class="ph"><img src="img/f2.jpg" width="1400" height="1867" loading="lazy" alt="Cabelo longo preto liso e brilhante"></div><div class="tx"><h3>Cabelo longo</h3><p>Fio longo, liso e com brilho.</p><a class="btn" data-m="Oi! Quero marcar um horário para cabelo longo.">Marcar horário</a></div></article>
+  <article class="card" id="s4"><span class="dot" style="background:var(--or)"></span><div class="ph"><img src="img/f4.jpg" width="1400" height="1867" loading="lazy" alt="Corte repicado em tom loiro acinzentado"></div><div class="tx"><h3>Corte e cor</h3><p>Corte com movimento e tom acinzentado.</p><a class="btn" data-m="Oi! Quero marcar um horário para corte e cor.">Marcar horário</a></div></article>
+  <article class="card" id="s5"><span class="dot" style="background:var(--tur)"></span><div class="ph"><img src="img/f5.jpg" width="1079" height="1328" loading="lazy" alt="Maquiagem artística colorida com brilhos"></div><div class="tx"><h3>Maquiagem artística</h3><p>Produção com cor, brilho e pedrarias.</p><a class="btn" data-m="Oi! Quero marcar um horário para maquiagem.">Marcar horário</a></div></article>
+  <article class="card" style="background:var(--ink);color:#fff"><div class="tx" style="justify-content:center;min-height:240px"><h3>Outro serviço?</h3><p style="color:#ffffffcc">Conte o que você quer e a gente combina o horário.</p><a class="btn" data-m="Oi! Quero marcar um horário.">Chamar no WhatsApp</a></div></article>
+ </div></div></section>
+
+
+
+<!--kx--><div class="kx"><div class="kx-b kx-e"><h2>Quem já veio conta</h2><div class="kx-d kx-4"><figure data-entra=sobe><blockquote>Excelente profissional que se dedica a atender o que a cliente pede. Gosto muito e super recomendo!</blockquote><figcaption>Aline T., no Google</figcaption></figure><figure><blockquote>Gosto muito do trabalho da Isabela. Já fiz 2 vezes sobrancelha e adorei o resultado. Ela também é muito simpática e disponível. Obrigada Isabela!</blockquote><figcaption>Sandra S., no Google</figcaption></figure><figure><blockquote>Amei o penteado e maquiagem que a Isa fez em mim e na minha filha! Durou muito, a festa toda! Fora a simpatia que fomos atendidas! Um amor de pessoa! Nota mil!!!</blockquote><figcaption>Raquel Z., no Google</figcaption></figure><figure><blockquote>A Isabela é super atenciosa com os clientes, já faço coloração com ela há um tempo e ela nunca decepciona, meu cabelo sempre fica lindo!! Recomendo sempre o serviço dela!</blockquote><figcaption>Aj L., no Google</figcaption></figure></div></div><div class="kx-b kx-m"><div><h2>Monte o seu horário</h2><p>Marque o que você quer. A mensagem se escreve sozinha e você só envia.</p></div><form data-pedido="5514996103940" data-oi="Oi! Vim pelo site e quero" data-verbo="marcar" data-vazio="marcar um horário" data-fim="Quais horários vocês têm e qual o valor?"><fieldset><legend>O que você quer?</legend><div class="kx-o"><label><input type="checkbox" value="cabelo colorido" checked>Cabelo colorido</label><label><input type="checkbox" value="mechas coloridas">Mechas coloridas</label><label><input type="checkbox" value="cabelo longo">Cabelo longo</label><label><input type="checkbox" value="corte e cor">Corte e cor</label><label><input type="checkbox" value="maquiagem artística">Maquiagem artística</label></div></fieldset><label class="kx-l" for="kxd">Algum detalhe? (opcional)</label><input id="kxd" type="text" maxlength="160" placeholder="Sexta à tarde" autocomplete="off"><p class="kx-l">Sua mensagem</p><p data-msg aria-live="polite">Oi! Vim pelo site e quero marcar um horário.</p><a class="kx-a" data-btn data-envia href="https://wa.me/5514996103940?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div><div class="kx-b kx-q"><div><h2>Antes de vir</h2><div><details open><summary>Como eu marco um horário?</summary><p>Escolha o que você quer aqui no site. O WhatsApp abre com a mensagem pronta e você só envia.</p></details><details><summary>Quanto custa?</summary><p>O valor depende do que você quer fazer. A gente passa na conversa, sem compromisso.</p></details><details><summary>Posso mandar uma foto do que eu quero?</summary><p>Pode. Mande a foto na conversa e a gente combina antes de você vir.</p></details></div></div></div></div><script>addEventListener("load",function(){var m=document.querySelector(".kx-m"),f=[].filter.call(document.querySelectorAll("a,div"),function(x){return getComputedStyle(x).position=="fixed"&&(/wa\.me/.test(x.href||"")||x.querySelector("a[href*='wa.me']"))});
+if(window.IntersectionObserver)new IntersectionObserver(function(e){f.forEach(function(x){x.style.visibility=e[0].isIntersecting?"hidden":""})}).observe(m)})</script><!--/kx--><section class="sal"><div class="wrap"><div class="grid">
+ <div class="pic"><img src="img/f3.jpg" width="1400" height="1867" loading="lazy" alt="Parede do salão com discos de retrato coloridos"></div>
+ <div><h2>O salão tem cara de ateliê.</h2><p class="lead" style="margin-bottom:0">Parede branca, discos de retrato coloridos, plantas e um cantinho de café. É um espaço para ficar à vontade enquanto a cor pega.</p></div>
+</div></div></section>
+
+<section class="how"><div class="wrap">
+ <h2>Como marcar</h2>
+ <ol><li>Escolha o serviço</li><li>Toque em marcar horário</li><li>Combine o dia pelo WhatsApp</li></ol>
+ <a class="btn" id="cta2" href="#">Marcar pelo WhatsApp</a>
+</div></section>
+
+<footer><div class="wrap"><b>Isabela Alves Beauty</b>R. Dr. Jaguaribe, 562 · Vila Nossa Sra. de Fátima<br>Botucatu - SP, 18608-155<br>WhatsApp (14) 99610-3940 · <a href="https://www.instagram.com/isabelaalvesbeauty">@isabelaalvesbeauty</a></div></footer>
+<a class="btn fix" id="fix" href="#">Marcar horário</a>
+<script>
+const N="5514996103940",u=m=>"https://wa.me/"+N+"?text="+encodeURIComponent(m);
+document.querySelectorAll("[data-m]").forEach(a=>{a.href=u(a.dataset.m);a.target="_blank";a.rel="noopener"});
+["cta","cta2","fix"].forEach(i=>{const a=document.getElementById(i);a.href=u("Oi! Quero marcar um horário.");a.target="_blank";a.rel="noopener"});
+const f=document.getElementById("fix");addEventListener("scroll",()=>f.classList.toggle("on",scrollY>innerHeight*.8),{passive:true});
+</script><script src="kit.js" defer></script></body></html>
